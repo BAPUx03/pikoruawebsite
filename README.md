@@ -1,3 +1,9 @@
+<div align="center">
+
+![Pikoruawebsite](https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=70&lines=Pikoruawebsite;Professional+web+project)
+
+</div>
+
 # 🏰 PIKORUA Realty — Web Application & Advisory Platform
 
 > Private luxury real estate advisory website for Ahmedabad. Built with Next.js 16 (App Router), Supabase (PostgreSQL), Sanity CMS, and Tailwind CSS v4.
